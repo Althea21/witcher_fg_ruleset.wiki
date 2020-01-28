@@ -18,7 +18,7 @@ This wiki is currently under construction and more pages will be added in the fu
 ### Combat automation
 * Attack vs Defense resolution
 * Damage resolution
-* Damage Type, Resistance, Vulnerabilities encoding
+* [Damage type, Resistances, Vulnerabilities encoding](https://github.com/Althea21/witcher_fg_ruleset/wiki/Damage-type,-Resistances,-Vulnerabilities-encoding)
 
 ### Magic resolution
 * upcoming ...
