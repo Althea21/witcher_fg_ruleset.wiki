@@ -1,4 +1,17 @@
-## Silver Damage
+This page explains how to properly encode damage type, resistances and vulnerabilities for them to be correctly applied to the target. This applies to anything that deals or receive damage (weapons, magic, armor, npc, ...)
+
+* [Damage Type](.#Damage-Type)
+* [Resistances](.#Resistances)
+* [Vulnerabilities](.#Vulnerabilities)
+* [Special Case : Silver Damage](.#Special-Case-:-Silver-Damage)
+
+## Damage Type
+
+## Resistances
+
+## Vulnerabilities
+
+## Special Case : Silver Damage
 
 > :information_source: _introduced in version beta 0.4_
 
