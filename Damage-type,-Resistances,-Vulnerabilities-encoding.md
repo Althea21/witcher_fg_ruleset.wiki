@@ -3,7 +3,8 @@ This page explains how to properly encode damage type, resistances and vulnerabi
 * [Damage Type](.#Damage-Type)
 * [Resistances](.#Resistances)
 * [Vulnerabilities](.#Vulnerabilities)
-* [Special Case : Silver Damage](.#Special-Case-:-Silver-Damage)
+* [Special Case : Silver Damage](#special-case--silver-damage)
+
 
 ## Damage Type
 
