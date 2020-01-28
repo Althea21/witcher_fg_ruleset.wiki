@@ -1,2 +1,27 @@
-Welcome to the witcher_fg_ruleset wiki!
+Welcome to the witcher_fg_ruleset wiki !
 
+This wiki is currently under construction and more pages will be added in the future.
+
+### Creating a character
+* Stats and derived stats
+* Profession
+* Skills
+* Combat tab
+* Magic tab
+* Planned features
+
+### Creating a NPC
+* Basics
+* Auto-calculation mode
+* Combat tab : difference with the PC sheet
+
+### Combat automation
+* Attack vs Defense resolution
+* Damage resolution
+* Damage Type, Resistance, Vulnerabilities encoding
+
+### Magic resolution
+* upcoming ...
+
+### Effects
+* upcoming ...
