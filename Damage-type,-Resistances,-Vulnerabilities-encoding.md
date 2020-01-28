@@ -5,6 +5,7 @@
 Here's how to properly encode silver damage.
 
 1. In the combat tab of your character (or NPC) sheet, add a new weapon by right-clicking in the weapon section, then select "Add weapon" menu entry. 
+
 :warning: In case, you're editing a NPC sheet, first check it is unlocked (the padlock at the top right corner must be open, if not click on it to unlock sheet)
 2. Open the weapon details window by clicking on the "i" icon at the end of the line.
 3. Edit the needed fields until the damage section.
