@@ -1,6 +1,6 @@
 ## Silver Damage
 
-:information_source: _since beta 0.4_
+> :information_source: _introduced in version beta 0.4_
 
 Here's how to properly encode silver damage.
 
