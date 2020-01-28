@@ -1,16 +1,13 @@
 This page explains how to properly encode damage type, resistances and vulnerabilities for them to be correctly applied to the target. This applies to anything that deals or receive damage (weapons, magic, armor, npc, ...)
 
-* [Damage Type](.#Damage-Type)
-* [Resistances](.#Resistances)
-* [Vulnerabilities](.#Vulnerabilities)
+* [Damage Type](#damage-type)
 * [Special Case : Silver Damage](#special-case--silver-damage)
+* [Resistances](#resistances)
+* [Vulnerabilities](#vulnerabilities)
 
 
 ## Damage Type
-
-## Resistances
-
-## Vulnerabilities
+in progress..
 
 ## Special Case : Silver Damage
 
@@ -36,3 +33,13 @@ When rolling damage, the silver damage dice will be shown in lighter gray and th
 ![Silver Damage](https://docs.google.com/drawings/d/e/2PACX-1vRRRAxRgGFEB7U_rXOFiV1IBVCEBKeYIntI2GRAyHoJ70ncQAKzgXjRjpEs7td0Ddil-xC6f0a6xBy0/pub?w=405&h=126)
 
 According to the core rule book p.247, the silver damage will be taken in account only when damaging a silver vulnerable opponent.
+
+
+## Resistances
+in progress..
+
+
+## Vulnerabilities
+in progress..
+
+
