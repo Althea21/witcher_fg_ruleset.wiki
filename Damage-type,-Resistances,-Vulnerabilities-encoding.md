@@ -1,5 +1,7 @@
 ## Silver Damage
 
+`:information_source: _since beta 0.4_`
+
 Here's how to properly encode silver damage.
 
 1. In the combat tab of your character (or NPC) sheet, add a new weapon by right-clicking in the weapon section, then select "Add weapon" menu entry. 
