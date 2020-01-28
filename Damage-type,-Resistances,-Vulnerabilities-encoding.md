@@ -13,4 +13,12 @@ Here's how to properly encode silver damage.
 
 4. Say your weapon sword is the basic witcher's silver sword that makes 1D6+2 damage and 3D6 silver damage. Edit the damage list and add a first damage item. Drop 1D6 in the dice field, add "2" to the number field and melee bonus in the stat.bonus cycler. Type for this one must be "P, S" (aka piercing and slashing) Add a second damage item and now drop 3D6 in the dice field. This time, Type must be "Silver"
 
-When rolling damage, the silver damage dice will be shown in lighter gray and the chat result will show the details of damage. The silver damage will be taken in account only when damaging a silver vulnerable opponent.
+Here's what you should eventually have :
+
+![Silver sword sample](https://docs.google.com/drawings/d/e/2PACX-1vQUmB_AIMF2GG7Fbgktr1HvMKddyT1opuM3Xen8ZZfJUmd2idebbE7P9T1mdhEJHA9JaZrW0QIh5nxK/pub?w=672&h=721)
+
+When rolling damage, the silver damage dice will be shown in lighter gray and the chat result will show the details of damage : 
+
+![Silver Damage](https://docs.google.com/drawings/d/e/2PACX-1vRRRAxRgGFEB7U_rXOFiV1IBVCEBKeYIntI2GRAyHoJ70ncQAKzgXjRjpEs7td0Ddil-xC6f0a6xBy0/pub?w=405&h=126)
+
+According to the core rule book p.247, the silver damage will be taken in account only when damaging a silver vulnerable opponent.
