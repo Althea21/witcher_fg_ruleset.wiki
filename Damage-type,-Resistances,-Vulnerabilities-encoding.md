@@ -11,7 +11,7 @@ Here's how to properly encode silver damage.
 
 3. Edit the needed fields until the damage section.
 
-4. Say your weapon sword is the basic witcher's silver sword that makes 1D6+2 damage and 3D6 silver damage. Edit the damage list and add a first damage item. Drop 1D6 in the dice field, add "2" to the number field and melee bonus in the stat.bonus cycler. Type for this one must be "P, S" (aka piercing and slashing) Add a second damage item and now drop 3D6 in the dice field. This time, Type must be "Silver"
+4. Say your weapon sword is the basic witcher's silver sword that makes 1D6+2 damage and 3D6 silver damage. Edit the damage list and add a first damage item. Drop 1D6 in the dice field, add "2" to the bonus field and melee bonus in the stat bonus cycler. Type for this one must be "P, S" (aka piercing and slashing) Add a second damage item and now drop 3D6 in the dice field. This time, Type must be "Silver"
 
 Here's what you should eventually have :
 
