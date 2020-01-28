@@ -2,6 +2,8 @@ Welcome to the witcher_fg_ruleset wiki !
 
 This wiki is currently under construction and more pages will be added in the future.
 
+* House rules option
+
 ### Creating a character
 * Stats and derived stats
 * Profession
