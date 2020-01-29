@@ -38,6 +38,8 @@ Once the defense roll is done the result is compared to the attack. Depending on
 * Attack succeeded : damages must be rolled 
 * Attack succeded and a critical wound is inflicted : the critical level is also displayed and will be handled automatically when rolling for damages.
 
+![](https://docs.google.com/drawings/d/e/2PACX-1vReRHjbNkOFYzilPdPuk12aXht9igtb7pKdI0NQmQ6J1412UJMhJtbRbv4f-ll-Pql5s40mLYNiqNlO/pub?w=378&h=127)
+
 ### 2.1 Special defense
 ⚠️ For now (beta 0.4) special actions, such as profession skills, are not considered as defense and will be not taken in account for combat automation. These must be handled manually.
 
