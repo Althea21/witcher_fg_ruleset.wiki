@@ -1,6 +1,8 @@
 The GM can choose how somes rules are handled by selecting some options.
 These options are, like any other ruleset, located within the "campaign options" window. (See fantasy grounds wiki for more information about [campaign options ⤴](https://www.fantasygrounds.com/wiki/index.php/Options) ).
 
+![Options](https://docs.google.com/drawings/d/e/2PACX-1vQP3UPOzRiKpGK0hZ1lnJpP7lHC8b5ktXdalOVLN-fDGbWyriKVkIzlTUQNyuxPa2Qz0rWfUOsDT6Cb/pub?w=112&h=140)
+
 Here are the options supported so far : 
 
 ## Silver Vulnerability management
