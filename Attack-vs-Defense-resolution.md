@@ -4,7 +4,9 @@ As in some advanced rulesets, combat resolution has been automated to spend less
 
 ## 1. Attack
 The offender need to target one or more opponent before rolling their attack (via the tokens on the battlemap or directly in the combat tracker using the target button). When this is done, the player can roll their attack.
-Is considered as an attack roll every offensive action button in the combat tab (beside weapons or brawling items).
+Is considered as an attack roll every offensive action button in the combat tab (beside weapons or brawling items) : 
+
+![Attacks](https://docs.google.com/drawings/d/e/2PACX-1vQdfRKP4ZjEfIShXjl929akREuZVXAQMPnL9sc9-RcF_G6divPAwDymSmQ_PtFpZvMSHs5VxB7C6jK7/pub?w=110&h=154)
 
 Information related to the attack (offender, target, roll result, ...) will be stored while waiting for the defense roll.
 
@@ -19,11 +21,18 @@ Strong attack modifier will be automatically added by using the correct attack b
 
 Several modifiers can be added depending on the circumstances (aiming, light, ...) by using the modifiers list available at the top of the right side bar. One or more modifiers can be activated **before** rolling for the attack.
 
+![Modifiers](https://docs.google.com/drawings/d/e/2PACX-1vSLBnzJEbLjL8xWMcCDpv7-G6-B2O8x7nJadSpawedrbCt36hUA45WIFh8sglmPx-W-y_PXdpNabDAJ/pub?w=692&h=437)
+
 Other modifiers can be handled manually using the standard [modifier stack ⤴](https://www.fantasygrounds.com/wiki/index.php/Modifier_Stack) at the bottom left.
+
+![Modifier Stack](https://docs.google.com/drawings/d/e/2PACX-1vQ9CD-FWMY4YsE13aOFDg6glPmI5rTioJzxSQNDFgHx-R75zq91S0EQfKarTthZ5m9EUNOAD5Uz0FHk/pub?w=100&h=100)
 
 ## 2. Defense
 When the attack roll is done, the defender must roll for defense.
-Is considered as an defense roll every defensive action button in the combat tab (beside weapons or brawling items and also the dodge and reposition action button at the top of the page).
+Is considered as an defense roll every defensive action button in the combat tab (beside weapons or brawling items and also the dodge and reposition action button at the top of the page) : 
+
+![Defenses]( https://docs.google.com/drawings/d/e/2PACX-1vRFtrMUk8gwQ7pqG8Piv_WxXY-ptTgMHtvxErcIc2MEfvKRGuYV6XXLk_DsmqrmyxKez17FV8rJhvkE/pub?w=125&h=100)
+
 Once the defense roll is done the result is compared to the attack. Depending on the difference, the outcome will be displayed in the chat box : 
 * Defense succeeded : end of the action
 * Attack succeeded : damages must be rolled 
@@ -35,9 +44,9 @@ Once the defense roll is done the result is compared to the attack. Depending on
 ### 2.2 Bonus/Malus
 Parry modifier will be automatically added by using the correct defense button
 
-As for the attack, modifiers can be added depending on the circumstances by using the modifiers list available at the top of the right side bar. One or more modifiers can be activated **before** rolling for the defense.
+As for the attack, modifiers can be added depending on the circumstances by using the modifiers list available at the top of the right side bar. One or more modifiers can be activated **before** rolling for the defense (see 1.3).
 
-Other modifiers can be handled manually using the standard [modifier stack ⤴](https://www.fantasygrounds.com/wiki/index.php/Modifier_Stack) at the bottom left.
+Other modifiers can be handled manually using the standard [modifier stack ⤴](https://www.fantasygrounds.com/wiki/index.php/Modifier_Stack) at the bottom left (see 1.3).
 
 ### 2.3 Weapon damage
 When an attack is succesfully blocked with a weapon, it will automatically take 1 point of reliability damage.
