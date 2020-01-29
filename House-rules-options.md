@@ -1,5 +1,5 @@
 The GM can choose how somes rules are handled by selecting some options.
-These options are, like any other ruleset, located within the options menu at the top of the right sidebar.
+These options are, like any other ruleset, located within the "campaign options" window. (See fantasy grounds wiki for more information about [campaign options](https://www.fantasygrounds.com/wiki/index.php/Options) ).
 
 Here are the options supported so far : 
 
