@@ -23,9 +23,13 @@ Other modifiers can be handled manually using the standard [modifier stack ⤴](
 
 ## 2. Defense
 When the attack roll is done, the defender must roll for defense.
-[to do]
+Is considered as an defense roll every defensive action button in the combat tab (beside weapons or brawling items and also the dodge and reposition action button at the top of the page).
+Once the defense roll is done the result is compared to the attack. Depending on the difference, the outcome will be displayed in the chat box : 
+* Defense succeeded : end of the action
+* Attack succeeded : damages must be rolled 
+* Attack succeded and a critical wound is inflicted : the critical level is also displayed and will be handled automatically when rolling for damages.
 
-### 2.1 Special attacks
+### 2.1 Special defense
 ⚠️ For now (beta 0.4) special actions, such as profession skills, are not considered as defense and will be not taken in account for combat automation. These must be handled manually.
 
 ### 2.2 Bonus/Malus
@@ -35,11 +39,17 @@ As for the attack, modifiers can be added depending on the circumstances by usin
 
 Other modifiers can be handled manually using the standard [modifier stack ⤴](https://www.fantasygrounds.com/wiki/index.php/Modifier_Stack) at the bottom left.
 
+### 2.3 Weapon damage
+When an attack is succesfully blocked with a weapon, it will automatically take 1 point of reliability damage.
+
 ## 3. Misc.
+
+* ❓ _I made a mistake / rolled against the wrong target while attacking_ 😞 ➡️ GM can reset all pending attack using the menu at the top left corner of the combat tracker. 
+
+* During a character round, all pending attacks are stacked as a queue (first in / first out) based on the attacker/defender pair, so if a character roll several attacks at once, every time a defense roll will be done it will be applied towards the first attack targeting the defender.
+
+* A pending attack is deleted when a defense had been rolled and succeded or damage for this attack had been rolled and apply
 
 * When passing a turn in the combat tracker (using down arrow at the bottom of the CT), all the information related to the pending attacks are reset.
  
-* ❓ _I made a mistake / rolled against the wrong target while attacking_ 😞 
-GM can reset all pending attack using the menu at the top left corner of the combat tracker. 
-
 * When attack vs defense resolution is done, if defense failed, the next step is [rolling for damages](Damage-resolution)
