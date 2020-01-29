@@ -55,9 +55,9 @@ When an attack is succesfully blocked with a weapon, it will automatically take 
 
 * ❓ _I made a mistake / rolled against the wrong target while attacking_ 😞 ➡️ GM can reset all pending attack using the menu at the top left corner of the combat tracker. 
 
-* During a character round, all pending attacks are stacked as a queue (first in / first out) based on the attacker/defender pair, so if a character roll several attacks at once, every time a defense roll will be done it will be applied towards the first attack targeting the defender.
+* During a character round, all pending attacks are stacked as a queue (first in / first out) based on the attacker/defender pair, so if a character roll several attacks at once, every time a defense roll will be done it will be compared with the first attack targeting the defender.
 
-* A pending attack is deleted when a defense had been rolled and succeded or damage for this attack had been rolled and apply
+* A pending attack is deleted when a defense had been rolled and succeded or damage for this attack had been rolled and applied
 
 * When passing a turn in the combat tracker (using down arrow at the bottom of the CT), all the information related to the pending attacks are reset.
  
