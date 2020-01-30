@@ -7,7 +7,23 @@ This page explains how to properly encode damage type, resistances and vulnerabi
 
 
 ## Damage Type
-in progress..
+When encoding damages you must specify which type it is if you want the resistances and vulnerabilities to work properly. When editing a damage you always have a "Type field". Here's the list of supported damages type : 
+
+Damage Type | Encoding
+------------|---------
+Piercing | P
+Slashing | S
+Bludgeoning | B
+Exploding | E
+Fire | fire
+Freeze | freeze 
+Poisonning | poison
+Bleeding | bleed
+Elemental (magic) | Element(X) where X can be one of : fire, air, water, earth or mixed
+
+Meteorite is an effect that must be checked while editing the weapon : 
+
+![Meteorite effect](https://docs.google.com/drawings/d/e/2PACX-1vQ5fg0ZUoTdIquQLqyhkYYTo7DQUrSX-deqcuZpyuqT-A_RbZu7umOuN-q8L6Q3tol5BT_9nYSn1ef6/pub?w=396&h=644)
 
 ## Special Case : Silver Damage
 
@@ -35,11 +51,21 @@ When rolling damage, the silver damage dice will be shown in lighter gray and th
 According to the core rule book p.247, the silver damage will be taken in account only when damaging a silver vulnerable opponent.
 
 
-## Resistances
-in progress..
+## Resistances & Vulnerabilities
+When encoding resistances and vulnerabilities you must specify which type it is if you want the damage resolution to work properly. Here's the list of supported resistance and vulnerabilities type : 
 
+Damage Type | Encoding
+------------|---------
+Piercing | P
+Slashing | S
+Bludgeoning | B
+Exploding | E
+Fire | fire
+Freeze | freeze 
+Poisonning | poison
+Bleeding | bleed
+Elemental (magic) | Element(X) where X can be one of : fire, air, water, earth, mixed or all
 
-## Vulnerabilities
-in progress..
+Silver and/or meteorite susceptibility are not handled this way but is inherent to the target nature (see [Options](https://github.com/Althea21/witcher_fg_ruleset/wiki/House-rules-options#silver-vulnerability-management)). 
 
 
