@@ -1,3 +1,5 @@
+> :information_source: _introduced in version beta 0.4_
+
 This page explains how to properly encode damage type, resistances and vulnerabilities for them to be correctly applied to the target. This applies to anything that deals or receive damage (weapons, magic, armor, npc, ...)
 
 * [Damage Type](#damage-type)
