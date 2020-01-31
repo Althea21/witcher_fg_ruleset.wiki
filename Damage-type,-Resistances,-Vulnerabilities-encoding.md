@@ -23,6 +23,8 @@ Poisonning | poison
 Bleeding | bleed
 Elemental (magic) | Element(X) where X can be one of : fire, air, water, earth or mixed
 
+## Special Case : Meteorite
+
 Meteorite is an effect that must be checked while editing the weapon : 
 
 ![Meteorite effect](https://docs.google.com/drawings/d/e/2PACX-1vQ5fg0ZUoTdIquQLqyhkYYTo7DQUrSX-deqcuZpyuqT-A_RbZu7umOuN-q8L6Q3tol5BT_9nYSn1ef6/pub?w=396&h=644)
