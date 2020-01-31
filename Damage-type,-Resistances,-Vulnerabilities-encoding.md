@@ -72,6 +72,7 @@ Freeze | freeze
 Poisonning | poison
 Bleeding | bleed
 Elemental (magic) | Element(X) where X can be one of : fire, air, water, earth, mixed or all
+[Soft spot](https://github.com/Althea21/witcher_fg_ruleset/wiki/Damage-resolution#special-case--soft-spot) | soft spot X (where X is the new SP)
 
 Silver and/or meteorite susceptibility are not handled this way but is inherent to the target nature (see [Options](https://github.com/Althea21/witcher_fg_ruleset/wiki/House-rules-options#silver-vulnerability-management)). 
 
