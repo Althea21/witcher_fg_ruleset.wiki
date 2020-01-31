@@ -12,6 +12,9 @@ If the attack is not aimed (no aiming modifier check), then location will be rol
 
 ## Armor
 Armor is includd in damage resolution depending on location. If final damages exceed armor SP, it will be reduced by 1.
+### Special case : soft spot
+Some monsters have a soft spot in their armor, reducing SP in that location and cancelling damage resistances.
+To enable this, you need to check the "Soft spot" damage modifier manually **before** rolling the damages. It will be effective only if target has a "soft spot X" vulnerability (where X is the new SP).
 
 ## Resistances and vulnerabilities
 Damages types, as well as armor and npc resistances, and vulnerabilities, need to be correctly configured to be included in damage calculation. (See [this page](https://github.com/Althea21/witcher_fg_ruleset/wiki/Damage-type,-Resistances,-Vulnerabilities-encoding) for more information)
