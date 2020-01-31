@@ -75,4 +75,4 @@ Elemental (magic) | Element(X) where X can be one of : fire, air, water, earth, 
 
 Silver and/or meteorite susceptibility are not handled this way but is inherent to the target nature (see [Options](https://github.com/Althea21/witcher_fg_ruleset/wiki/House-rules-options#silver-vulnerability-management)). 
 
-
+:information_source: Potion vulnerabilities will be added in a later update
