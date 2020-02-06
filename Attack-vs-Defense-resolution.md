@@ -27,6 +27,14 @@ Other modifiers can be handled manually using the standard [modifier stack ⤴](
 
 ![Modifier Stack](https://docs.google.com/drawings/d/e/2PACX-1vQ9CD-FWMY4YsE13aOFDg6glPmI5rTioJzxSQNDFgHx-R75zq91S0EQfKarTthZ5m9EUNOAD5Uz0FHk/pub?w=100&h=100)
 
+### 1.4 Aimed attack and location
+
+If you want to aim your attack you should use the "Aiming Modifiers" (see 1.3 above). 
+
+If you do, the malus you get will be automatically applied to your attack roll. If your attack succeed, the damage modifier will also take the location you aimed into account.
+
+If you don't aim a specific location, location will be rolled automatically at damage resolution (the roll nature depends on if you inflicted a critical wound or not).
+
 ## 2. Defense
 When the attack roll is done, the defender must roll for defense.
 Is considered as an defense roll every defensive action button in the combat tab (beside weapons or brawling items and also the dodge and reposition action button at the top of the page) : 
