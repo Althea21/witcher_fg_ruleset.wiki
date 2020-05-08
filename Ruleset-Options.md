@@ -8,6 +8,7 @@ Here are the ruleset options added so far :
 
 ## Combat rule : Show health to players in the combat tracker
 > :information_source: _introduced in version beta 0.5_
+
 There are 2 options to set wether or not players can see health and stamina level in the combat tracker. By default, these information are hidden for players. The GM can choose to show health for allies and for non-allies separately.
 
 ## House rule : Silver Vulnerability management
