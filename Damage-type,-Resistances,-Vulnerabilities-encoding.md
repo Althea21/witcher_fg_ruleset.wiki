@@ -55,7 +55,7 @@ When rolling damage, the silver damage dice will be shown in lighter gray and th
 ![Silver Damage](https://docs.google.com/drawings/d/e/2PACX-1vRRRAxRgGFEB7U_rXOFiV1IBVCEBKeYIntI2GRAyHoJ70ncQAKzgXjRjpEs7td0Ddil-xC6f0a6xBy0/pub?w=405&h=126)
 
 The silver damage will be taken into account only when damaging a silver vulnerable opponent.
-Silver susceptibility is based on the target nature (see [Options](https://github.com/Althea21/witcher_fg_ruleset/wiki/House-rules-options#silver-vulnerability-management)). 
+Silver susceptibility is based on the target nature (see [Options](https://github.com/Althea21/witcher_fg_ruleset/wiki/Ruleset-Options#silver-vulnerability-management)). 
 
 
 ## Resistances & Vulnerabilities
