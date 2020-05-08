@@ -2,7 +2,7 @@ Welcome to the witcher_fg_ruleset wiki !
 
 This wiki is currently under construction and more pages will be added in the future.
 
-* [House rules options](House-rules-options)
+* [Ruleset options](House-rules-options)
 
 ### Creating a character
 * Stats and derived stats
