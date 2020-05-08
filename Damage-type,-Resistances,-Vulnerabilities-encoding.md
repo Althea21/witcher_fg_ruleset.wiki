@@ -32,7 +32,7 @@ Meteorite is an effect that must be checked while editing the weapon :
 
 ![Meteorite effect](https://docs.google.com/drawings/d/e/2PACX-1vQ5fg0ZUoTdIquQLqyhkYYTo7DQUrSX-deqcuZpyuqT-A_RbZu7umOuN-q8L6Q3tol5BT_9nYSn1ef6/pub?w=396&h=644)
 
-Meteorite susceptibility is based on the target nature (see [Options](https://github.com/Althea21/witcher_fg_ruleset/wiki/Ruleset-Options#silver-vulnerability-management)). 
+Meteorite susceptibility is based on the target nature (see [Options](https://github.com/Althea21/witcher_fg_ruleset/wiki/Ruleset-Options#house-rule--silver-vulnerability-management)). 
 
 ## Special Case : Silver
 
@@ -55,7 +55,7 @@ When rolling damage, the silver damage dice will be shown in lighter gray and th
 ![Silver Damage](https://docs.google.com/drawings/d/e/2PACX-1vRRRAxRgGFEB7U_rXOFiV1IBVCEBKeYIntI2GRAyHoJ70ncQAKzgXjRjpEs7td0Ddil-xC6f0a6xBy0/pub?w=405&h=126)
 
 The silver damage will be taken into account only when damaging a silver vulnerable opponent.
-Silver susceptibility is based on the target nature (see [Options](https://github.com/Althea21/witcher_fg_ruleset/wiki/Ruleset-Options#silver-vulnerability-management)). 
+Silver susceptibility is based on the target nature (see [Options](https://github.com/Althea21/witcher_fg_ruleset/wiki/Ruleset-Options#house-rule--silver-vulnerability-management)). 
 
 
 ## Resistances & Vulnerabilities
@@ -74,6 +74,6 @@ Bleeding | bleed
 Elemental (magic) | Element(X) where X can be one of : fire, air, water, earth, mixed or all
 [Soft spot](https://github.com/Althea21/witcher_fg_ruleset/wiki/Damage-resolution#special-case--soft-spot) | soft spot X (where X is the new SP)
 
-Silver and/or meteorite susceptibility are not handled this way but is inherent to the target nature (see [Options](https://github.com/Althea21/witcher_fg_ruleset/wiki/Ruleset-Options#silver-vulnerability-management)). 
+Silver and/or meteorite susceptibility are not handled this way but is inherent to the target nature (see [Options](https://github.com/Althea21/witcher_fg_ruleset/wiki/Ruleset-Options#house-rule--silver-vulnerability-management)). 
 
 :information_source: Oil vulnerabilities will be added in a later update
