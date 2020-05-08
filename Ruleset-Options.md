@@ -1,11 +1,16 @@
 The GM can choose how somes rules are handled by selecting some options.
+
 These options are, like any other ruleset, located within the "campaign options" window. (See fantasy grounds wiki for more information about [campaign options ⤴](https://www.fantasygrounds.com/wiki/index.php/Options) ).
 
 ![Options](https://docs.google.com/drawings/d/e/2PACX-1vQP3UPOzRiKpGK0hZ1lnJpP7lHC8b5ktXdalOVLN-fDGbWyriKVkIzlTUQNyuxPa2Qz0rWfUOsDT6Cb/pub?w=112&h=140)
 
-Here are the options supported so far : 
+Here are the ruleset options added so far : 
 
-## Silver Vulnerability management
+## Combat rule : Show health to players in the combat tracker
+> :information_source: _introduced in version beta 0.5_
+There are 2 options to set wether or not players can see health and stamina level in the combat tracker. By default, these information are hidden for players. The GM can choose to show health for allies and for non-allies separately.
+
+## House rule : Silver Vulnerability management
 > :information_source: _introduced in version beta 0.4_
 
 This option set how monster's silver vulnerability is handled (as described in the core rule book p.175) : 
