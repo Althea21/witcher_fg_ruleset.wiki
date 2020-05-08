@@ -3,9 +3,9 @@
 This page explains how to properly encode damage type, resistances and vulnerabilities for them to be correctly applied to the target. This applies to anything that deals or receive damage (weapons, magic, armor, npc, ...)
 
 * [Damage Type](#damage-type)
-* [Special Case : Silver Damage](#special-case--silver-damage)
-* [Resistances](#resistances)
-* [Vulnerabilities](#vulnerabilities)
+* [Special Case : Meteorite](#special-case--meteorite)
+* [Special Case : Silver Damage](#special-case--silver)
+* [Resistances and Vulnerabilities](#resistances--vulnerabilities)
 
 
 ## Damage Type
@@ -32,7 +32,7 @@ Meteorite is an effect that must be checked while editing the weapon :
 
 ![Meteorite effect](https://docs.google.com/drawings/d/e/2PACX-1vQ5fg0ZUoTdIquQLqyhkYYTo7DQUrSX-deqcuZpyuqT-A_RbZu7umOuN-q8L6Q3tol5BT_9nYSn1ef6/pub?w=396&h=644)
 
-Meteorite susceptibility is based on the target nature (see [Options](https://github.com/Althea21/witcher_fg_ruleset/wiki/House-rules-options#silver-vulnerability-management)). 
+Meteorite susceptibility is based on the target nature (see [Options](https://github.com/Althea21/witcher_fg_ruleset/wiki/Ruleset-Options#silver-vulnerability-management)). 
 
 ## Special Case : Silver
 
@@ -74,6 +74,6 @@ Bleeding | bleed
 Elemental (magic) | Element(X) where X can be one of : fire, air, water, earth, mixed or all
 [Soft spot](https://github.com/Althea21/witcher_fg_ruleset/wiki/Damage-resolution#special-case--soft-spot) | soft spot X (where X is the new SP)
 
-Silver and/or meteorite susceptibility are not handled this way but is inherent to the target nature (see [Options](https://github.com/Althea21/witcher_fg_ruleset/wiki/House-rules-options#silver-vulnerability-management)). 
+Silver and/or meteorite susceptibility are not handled this way but is inherent to the target nature (see [Options](https://github.com/Althea21/witcher_fg_ruleset/wiki/Ruleset-Options#silver-vulnerability-management)). 
 
 :information_source: Oil vulnerabilities will be added in a later update
