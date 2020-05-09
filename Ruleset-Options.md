@@ -13,6 +13,12 @@ There are 2 options to set wether or not players can see health and stamina leve
 
 These options are in the **Combat (GM)** sections of the options
 
+## House rule : Automate Armor/Weapon damaging
+> :information_source: _introduced in version beta 0.5_
+
+These options allow the GM to choose if armor and weapon are automaticcaly damaged duing combat resolution (block weapon damages, sp armor when receiving damages). They're active by default but can be set to off in the options panel.
+
+
 ## House rule : Silver Vulnerability management
 > :information_source: _introduced in version beta 0.4_
 
