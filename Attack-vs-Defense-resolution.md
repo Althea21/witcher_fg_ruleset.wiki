@@ -13,7 +13,7 @@ Information related to the attack (offender, target, roll result, ...) will be s
 ### 1.1 Multiple target
 Targeting multiple opponents wil roll as many attacks as targets.
 
-### 1.2 Special attacks
+### 1.2 Special attacks and profession skills
 ⚠️ For now (beta 0.4) special actions, such as profession skills, are not considered as an attack and will be not taken in account for combat automation. These must be handled manually except the one listed below.
 
 #### 1.2.1 Twin shot
