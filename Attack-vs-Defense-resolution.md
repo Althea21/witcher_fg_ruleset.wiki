@@ -14,7 +14,15 @@ Information related to the attack (offender, target, roll result, ...) will be s
 Targeting multiple opponents wil roll as many attacks as targets.
 
 ### 1.2 Special attacks
-⚠️ For now (beta 0.4) special actions, such as profession skills, are not considered as an attack and will be not taken in account for combat automation. These must be handled manually.
+⚠️ For now (beta 0.4) special actions, such as profession skills, are not considered as an attack and will be not taken in account for combat automation. These must be handled manually except the one listed below.
+
+#### 1.2.1 Twin shot
+> :information_source: _introduced in version beta 0.5_
+
+If a profession skill named "Twin shot" exists and has a value greater than 0 then a new attack type is available for ranged weapon in the combat tab.
+
+Twin shot allows a man at arms to shot two projectiles in a single shot. If the attack roll is successful, the damage can be rolled twice. If the shot is aimed only the first projectile will be aimed, the second will hit a random location on the target. If the attack results in critical, only the first projectile is treated as such, the second one will make standard damages.
+
 
 ### 1.3 Bonus/Malus
 Strong attack modifier will be automatically added by using the correct attack button
