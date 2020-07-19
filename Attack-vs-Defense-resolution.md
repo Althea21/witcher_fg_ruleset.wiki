@@ -23,6 +23,14 @@ If a profession skill named "Twin shot" exists and has a value greater than 0 th
 
 Twin shot allows a man at arms to shot two projectiles in a single shot. If the attack roll is successful, the damage can be rolled twice. If the shot is aimed only the first projectile will be aimed, the second will hit a random location on the target. If the attack results in critical, only the first projectile is treated as such, the second one will make standard damages.
 
+#### 1.2.2 Pin Point Aim
+> :information_source: _introduced in version beta 0.5_
+
+When scoring a critical shot, pin point aim allows a man at arms to add their Pin Point Aim value to their critical roll (location only). To enable this, after a critical hit and rolling a successful pin point aim roll you just have to enable the "Pin Point Aim" modifier before rolling damage.
+If the modifier is active, and a profession skill named "Pin Point Aim" exists and has a value greater than 0 then this value will be added to the critical location roll automatically.
+
+![Modifiers](https://docs.google.com/drawings/d/e/2PACX-1vT0vWexnsWLojWoEK8pf1ya-EYbNKNbkI0yEkJdxwYDfCTa67ApjV-ru2xzUPpMwlPYdJlSJudAYZQd/pub?w=660&h=414)
+
 
 ### 1.3 Bonus/Malus
 Strong attack modifier will be automatically added by using the correct attack button
