@@ -25,5 +25,5 @@ This wiki is currently under construction and more pages will be added in the fu
 ### Magic resolution
 * upcoming ...
 
-### Effects
+### Effects & Conditions
 * upcoming ...
