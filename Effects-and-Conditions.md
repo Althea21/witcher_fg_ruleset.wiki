@@ -25,5 +25,7 @@ You can set a specific duration (in round) that will be automatically decrease i
 
 ### Managing effects in the combat tracker
 You can manage effects in the combat tracker by clicking on the effect button of the character you want : 
+
 ![effect details](https://docs.google.com/drawings/d/e/2PACX-1vSp08N64gUrN8Nb6o_hcpEn2VYWorB2ZvmSQgNmjQKjz9yQhxCh7jUMkihTS95lK9_ZQmFxj_sdVIaw/pub?w=546&h=552)
+
 You can change its duration, visibility, remove it, ... (Core RPG functionnality)
